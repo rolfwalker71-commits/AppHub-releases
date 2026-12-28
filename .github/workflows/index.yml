@@ -1,0 +1,32 @@
+name: Index
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [catalog.json, build_index.py, .github/workflows/index.yml]
+permissions:
+  contents: write
+concurrency: index
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m pip install --quiet --break-system-packages pillow
+      - name: Build index
+        run: python3 build_index.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Commit changes
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for f in index.json pins.json icons; do [ -e "$f" ] && git add "$f"; done
+          git diff --cached --quiet && exit 0
+          git commit -m "Update index"
+          git pull --rebase
+          git push
