@@ -494,16 +494,16 @@
    "device": "phone",
    "self": true,
    "pkg": "ch.rolfwalker.apphub",
-   "code": 2026122801,
-   "version": "0.1.0",
+   "code": 2026122802,
+   "version": "0.2.0",
    "minSdk": 31,
    "cert": "ef1b64402b6da126ad4e5bbb64fa861991672a2858fb6c1aa5aeb919056b5cd4",
-   "sha256": "c9bfbf8c19ec5a24235b065408cf86cf8dc427c1047ca8bbcd52e61b5381c6f4",
+   "sha256": "71f49af2ee0e1a5f999ad14fd552d983fae8e1c04c88995385e47db739cca6f0",
    "icon": "icons/apphub.png",
-   "size": 2889136,
-   "url": "https://github.com/rolfwalker71-commits/AppHub-releases/releases/download/v0.1.0-2026122801/AppHub-0.1.0-2026122801.apk",
-   "published": "2026-12-28T08:00:28Z",
-   "notes": "Erste Version.\n\n- Alle Apps an einem Ort: Updates zuerst, dann neue und aktuelle Apps\n- Mehrere Apps auf einmal installieren, zum Beispiel für ein neues Handy\n- Prüfsumme und Signatur werden vor jeder Installation geprüft\n- Zweimal am Tag eine Suche nach neuen Versionen, mit Mitteilung\n\nAb Android 12. APK herunterladen und öffnen."
+   "size": 2928384,
+   "url": "https://github.com/rolfwalker71-commits/AppHub-releases/releases/download/v0.2.0-2026122802/AppHub-0.2.0-2026122802.apk",
+   "published": "2026-12-28T08:33:32Z",
+   "notes": "Widget und Tablet-Ansicht.\n\n- Widget 4×2 für den Startbildschirm: wartende Updates mit Knopf «Laden», sonst der Stand der letzten Prüfung\n- Tablet im Querformat: Liste links, Details rechts\n- Listen behalten ihre Position beim Zurückkehren\n\nBestehende Installationen bieten das Update im Hub an."
   }
  ]
 }
