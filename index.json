@@ -483,6 +483,27 @@
    "url": "https://github.com/rolfwalker71-commits/LanguageBuddyRussian-releases/releases/download/v1.1.2-2026122704/Russisch-1.1.2-2026122704.apk",
    "published": "2026-12-27T17:24:45Z",
    "notes": "Русский A1-B2 1.1.2 (Build 2026122704): Dunkelmodus überarbeitet, alle Unterseiten (Einstellungen, Spiele usw.) sind jetzt gut lesbar, Startbildschirm dunkel."
+  },
+  {
+   "id": "apphub",
+   "name": "App-Hub",
+   "desc": "Alle eigenen Apps an einem Ort",
+   "group": "Technik",
+   "family": false,
+   "repo": "rolfwalker71-commits/AppHub-releases",
+   "device": "phone",
+   "self": true,
+   "pkg": "ch.rolfwalker.apphub",
+   "code": 2026122801,
+   "version": "0.1.0",
+   "minSdk": 31,
+   "cert": "ef1b64402b6da126ad4e5bbb64fa861991672a2858fb6c1aa5aeb919056b5cd4",
+   "sha256": "c9bfbf8c19ec5a24235b065408cf86cf8dc427c1047ca8bbcd52e61b5381c6f4",
+   "icon": "icons/apphub.png",
+   "size": 2889136,
+   "url": "https://github.com/rolfwalker71-commits/AppHub-releases/releases/download/v0.1.0-2026122801/AppHub-0.1.0-2026122801.apk",
+   "published": "2026-12-28T08:00:28Z",
+   "notes": "Erste Version.\n\n- Alle Apps an einem Ort: Updates zuerst, dann neue und aktuelle Apps\n- Mehrere Apps auf einmal installieren, zum Beispiel für ein neues Handy\n- Prüfsumme und Signatur werden vor jeder Installation geprüft\n- Zweimal am Tag eine Suche nach neuen Versionen, mit Mitteilung\n\nAb Android 12. APK herunterladen und öffnen."
   }
  ]
 }

@@ -1,4 +1,8 @@
 {
+ "apphub": {
+  "pkg": "ch.rolfwalker.apphub",
+  "cert": "ef1b64402b6da126ad4e5bbb64fa861991672a2858fb6c1aa5aeb919056b5cd4"
+ },
  "calwidget": {
   "pkg": "ch.rolfwalker.calwidget",
   "cert": "bc4363b11d42420ea3a77c1120e3792c4b33c3e9273b9e1f613426caae4115f3"
