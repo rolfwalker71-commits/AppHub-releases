@@ -1,0 +1,94 @@
+{
+ "calwidget": {
+  "pkg": "ch.rolfwalker.calwidget",
+  "cert": "bc4363b11d42420ea3a77c1120e3792c4b33c3e9273b9e1f613426caae4115f3"
+ },
+ "circle": {
+  "pkg": "ch.rolfwalker.circle",
+  "cert": "8ed27b6446fc2f3d6c55a35d9a0620025eb346dc1d51d7db915d0e5b55fed8bd"
+ },
+ "eidgenoss": {
+  "pkg": "ch.rolfwalker.eidgenoss",
+  "cert": "2d8ffd0fa2d3ad0013c6f7731cf67da78ae872e40d402c773b13601d27e20545"
+ },
+ "english": {
+  "pkg": "ch.rolfwalker.ferienenglisch",
+  "cert": "90ecd975d8c732f3f1f7576b3eccd89bdf8cca61e3139426c951b457fb4af157"
+ },
+ "hauszentrale": {
+  "pkg": "ch.rolfwalker.hauszentrale",
+  "cert": "06ad4d5a7bc0b1ebb14ba78f39edd7eda253d75501d9f9f9c37eb08d191e7121"
+ },
+ "hauszentralewidget": {
+  "pkg": "ch.rolfwalker.hauszentralewidget",
+  "cert": "9e7f51da5cd7c7df328fe6ac37a3e99c5ee980a281ed45f3028e21923e7956b7"
+ },
+ "healthsync": {
+  "pkg": "ch.rolfwalker.healthsync",
+  "cert": "cf669731728b988015e7c6ad21e70a483d189d1c742c438d284662b71344cf90"
+ },
+ "hikeandbike": {
+  "pkg": "ch.rolfwalker.hikeandbike",
+  "cert": "881a853acb51c67e72f9dd428183ab7b3ab8c728be90b57e2a691cc4539c532a"
+ },
+ "hockey": {
+  "pkg": "ch.rolfwalker.hockey",
+  "cert": "168737b19503dfe385db3b745b9f2f05df6186a0a0b0565580b1ff31ae6d3604"
+ },
+ "leafdoc": {
+  "pkg": "ch.rolfwalker.leafdoc",
+  "cert": "5729506e65e3dae6ab4dca3070659be2e353dd67956e2682561e6f2f526ec2ca"
+ },
+ "memory": {
+  "pkg": "ch.rolfwalker.memory",
+  "cert": "7bc07e7e1538aa43f46185ddd0087c6020bc228709a39a04f4eb6d72099aa839"
+ },
+ "mindspace": {
+  "pkg": "ch.rolfwalker.mindspace",
+  "cert": "fa86dc21b06bd1fe151eb56ef5a54b7aafc7b02d0ba80aad92dc0aa4d9ba2241"
+ },
+ "networkscan": {
+  "pkg": "ch.rolfwalker.networkscan",
+  "cert": "5dcb6e7356a364238c7e247337860970d717aa27bb8a51fd084b1afc4ae14446"
+ },
+ "nutrisight": {
+  "pkg": "ch.rolfwalker.nutrisight",
+  "cert": "d7dfa69c4ea916dab950aba9624ed9e43c075053d06e0931bb2601487867110a"
+ },
+ "poschte": {
+  "pkg": "ch.rolfwalker.poschte",
+  "cert": "b05b761cd0e16cb2f8cd01d5a12371f6fc62ee08a7c42f961111210e02b06f31"
+ },
+ "proxmoxcc": {
+  "pkg": "ch.rolfwalker.proxmoxcc",
+  "cert": "c6cbba436d3a3de8a65a2aca11bb3aff87731256f2b67d120dfe0bd0a63caadf"
+ },
+ "russisch": {
+  "pkg": "ch.rolfwalker.russisch",
+  "cert": "b93dedf3ac1b7720a7e0ec43a450039f25ad59728661cfc4713235259ecf17c1"
+ },
+ "shellbuddy": {
+  "pkg": "ch.rolfwalker.shellbuddy",
+  "cert": "5907fa2597b86700cbba06d789793d6685aa859dd0196752c278f4302489d43f"
+ },
+ "shiftplanner": {
+  "pkg": "ch.rolfwalker.shiftplanner",
+  "cert": "a83b7d0ca289f32c8fd223ee7af5551c5ffcc66d1525d89bcf7a73cde1339e21"
+ },
+ "spielebox": {
+  "pkg": "ch.rolfwalker.spielebox",
+  "cert": "1201ee7081aba3dbc1e66c9904307fcb4893455bcbf6c102651118c0598fe724"
+ },
+ "sysinfo": {
+  "pkg": "ch.rolfwalker.sysinfo",
+  "cert": "76fc10195cd6c7de5bb06b885cc3497461edf531056c56b2ebaebd0316f57f83"
+ },
+ "travelbuddy": {
+  "pkg": "ch.rolfwalker.travelbuddy",
+  "cert": "8b49fa74febbaa48bf0b10784de19e5f07c0b0c10c793cde3181f58b4ad8d2a2"
+ },
+ "wetter": {
+  "pkg": "ch.rolfwalker.wetter",
+  "cert": "b4ccad13dcb4f634f900a465d5aaecc9b957ab7a0e463260d1760956b112ff9a"
+ }
+}
