@@ -494,16 +494,16 @@
    "device": "phone",
    "self": true,
    "pkg": "ch.rolfwalker.apphub",
-   "code": 2026122802,
-   "version": "0.2.0",
+   "code": 2026122803,
+   "version": "0.3.0",
    "minSdk": 31,
    "cert": "ef1b64402b6da126ad4e5bbb64fa861991672a2858fb6c1aa5aeb919056b5cd4",
-   "sha256": "71f49af2ee0e1a5f999ad14fd552d983fae8e1c04c88995385e47db739cca6f0",
+   "sha256": "32aab056a843c852679ebad11faa7e9a5c978519eab141d795c3527d4e36f3cb",
    "icon": "icons/apphub.png",
-   "size": 2928384,
-   "url": "https://github.com/rolfwalker71-commits/AppHub-releases/releases/download/v0.2.0-2026122802/AppHub-0.2.0-2026122802.apk",
-   "published": "2026-12-28T08:33:32Z",
-   "notes": "Widget und Tablet-Ansicht.\n\n- Widget 4×2 für den Startbildschirm: wartende Updates mit Knopf «Laden», sonst der Stand der letzten Prüfung\n- Tablet im Querformat: Liste links, Details rechts\n- Listen behalten ihre Position beim Zurückkehren\n\nBestehende Installationen bieten das Update im Hub an."
+   "size": 2977564,
+   "url": "https://github.com/rolfwalker71-commits/AppHub-releases/releases/download/v0.3.0-2026122803/AppHub-0.3.0-2026122803.apk",
+   "published": "2026-12-28T08:47:19Z",
+   "notes": "Automatische Updates und private Apps.\n\n- Automatisch installieren: Beim Laden, im WLAN und wenn das Gerät ruht, installiert der Hub Updates selbst. Das gilt nur für Apps, die er zuletzt selbst installiert hat. Abschaltbar in den Einstellungen\n- Private Apps mit eigenem GitHub-Zugang, freiwillig. Der Zugang bleibt verschlüsselt auf dem Gerät\n\nBestehende Installationen bieten das Update im Hub an."
   }
  ]
 }
