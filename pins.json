@@ -94,5 +94,9 @@
  "wetter": {
   "pkg": "ch.rolfwalker.wetter",
   "cert": "b4ccad13dcb4f634f900a465d5aaecc9b957ab7a0e463260d1760956b112ff9a"
+ },
+ "znueni": {
+  "pkg": "ch.rolfwalker.znueni",
+  "cert": "8826b4b9f39696da8a73c0e72f45663695d9242e079ae60ceb4089f6713358f5"
  }
 }
