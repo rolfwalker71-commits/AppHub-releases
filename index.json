@@ -494,16 +494,16 @@
    "device": "phone",
    "self": false,
    "pkg": "ch.rolfwalker.znueni",
-   "code": 2026122901,
-   "version": "0.1.0",
+   "code": 2026122902,
+   "version": "0.2.0",
    "minSdk": 30,
    "cert": "8826b4b9f39696da8a73c0e72f45663695d9242e079ae60ceb4089f6713358f5",
-   "sha256": "9ae352e4ae5356dafa23e0a337bfde6c812d91e03c8982449208ac066d036298",
+   "sha256": "0106fbe5e528b84cd340652ce1e35f9f89e02ba7202ad9bceb819a298369c0e5",
    "icon": "icons/znueni.png",
-   "size": 5010570,
-   "url": "https://github.com/rolfwalker71-commits/Znueni-releases/releases/download/v0.1.0-2026122901/Znueni-0.1.0-2026122901.apk",
-   "published": "2026-12-29T21:21:57Z",
-   "notes": "Erste Version.\n\n- Ausgabe um 09:00 und 16:00, der Apfel zeigt, wie viel übrig ist\n- Alles nach Ordnern, Suche, Gemerkt, stumme Wörter\n- Quellen per Stichwort oder Adresse: Websites, YouTube, Podcasts, Bluesky, Mastodon, GitHub\n- Stichwörtern folgen\n- Umzug von Feedly per OPML, Export jederzeit\n- Voller Text ohne Werbung, Vorlesen, Podcast-Player\n- Handy und Tablet, hell und dunkel"
+   "size": 5049074,
+   "url": "https://github.com/rolfwalker71-commits/Znueni-releases/releases/download/v0.2.0-2026122902/Znueni-0.2.0-2026122902.apk",
+   "published": "2026-12-29T21:50:11Z",
+   "notes": "- Zwischen Beiträgen wischen, mit Anzeige «3 von 12»\n- Drei Widgets in vielen Grössen: Ausgabe, Überblick und Schlagzeilen, mit Anzahl Beiträgen und letzter Aktualisierung\n- Widgets hinzufügen: Einstellungen, Widgets"
   },
   {
    "id": "apphub",
