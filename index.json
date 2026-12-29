@@ -368,16 +368,16 @@
    "device": "phone",
    "self": false,
    "pkg": "ch.rolfwalker.hockey",
-   "code": 2026120604,
+   "code": 2026122901,
    "version": "1.1",
    "minSdk": 28,
    "cert": "168737b19503dfe385db3b745b9f2f05df6186a0a0b0565580b1ff31ae6d3604",
-   "sha256": "75d81888f5e4935e83124b3525f6dcd4c11e0c70527a6c8df7976f94470fc00a",
+   "sha256": "7e04514cc7c6be22de4fc3ecf140a498f46988cb96463b2fb599f95f8da337eb",
    "icon": "icons/hockey.png",
    "size": 4923037,
-   "url": "https://github.com/rolfwalker71-commits/AndroidHockey/releases/download/v1.1-2026120604/androidHockey-1.1-2026120604.apk",
-   "published": "2026-12-06T16:19:48Z",
-   "notes": "Live widget: logo | score | logo layout in every size, abbreviations raised"
+   "url": "https://github.com/rolfwalker71-commits/AndroidHockey/releases/download/v1.1-2026122901/androidHockey-1.1-2026122901.apk",
+   "published": "2026-12-29T19:43:07Z",
+   "notes": "Widget: Logo-Hintergrund im Dark Mode korrigiert"
   },
   {
    "id": "spielebox",
