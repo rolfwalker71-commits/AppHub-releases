@@ -515,16 +515,16 @@
    "device": "phone",
    "self": false,
    "pkg": "ch.rolfwalker.clipbuddy",
-   "code": 2026123004,
-   "version": "0.3.0",
+   "code": 2026123005,
+   "version": "0.4.0",
    "minSdk": 31,
    "cert": "05b28cf358b77a54752e48e8ff5a2c656cbfa200a459059d46907f9f3380c361",
-   "sha256": "53f0c457b9bf0bb02c824c21351cf423051337c6bcd1353aaac0d4eb5e51c232",
+   "sha256": "9ec95eb1f9bd0d78f96f355b867e55f8412fd5fdbd56759ee769cc77008f2351",
    "icon": "icons/clipbuddy.png",
-   "size": 4055270,
-   "url": "https://github.com/rolfwalker71-commits/ClipBuddy-releases/releases/download/v0.3.0/ClipBuddy-0.3.0-2026123004.apk",
-   "published": "2026-12-30T20:24:43Z",
-   "notes": "- Android: Kopien vom Handy gehen automatisch an die anderen Geräte, wenn die kostenlose App Shizuku läuft. ClipBuddy führt durch die Einrichtung. Ohne Shizuku bleibt alles wie bisher\n- Bilder und Screenshots bis 10 MB in beide Richtungen, am Handy auch über das Teilen-Menü\n- Ausschlusslisten: Kopien aus bestimmten Apps oder mit bestimmtem Inhalt werden nie automatisch gesendet. Bekannte Passwortmanager sind eingetragen\n- Privater Modus: Das Gerät empfängt weiter, sendet aber nichts automatisch\n- Pro Gerät wählbar: Text, Links, Bilder\n- Behoben: Ein Gerät, das genau beim Verbinden entfernt wurde, konnte vertraut bleiben\n- Neue Icons für Windows und Android\n- Bilder brauchen auf beiden Geräten 0.3.0. Text und Links gehen weiterhin auch mit 0.2.1"
+   "size": 4276506,
+   "url": "https://github.com/rolfwalker71-commits/ClipBuddy-releases/releases/download/v0.4.0/ClipBuddy-0.4.0-2026123005.apk",
+   "published": "2026-12-30T21:54:39Z",
+   "notes": "- Dateien und ganze Ordner zwischen allen gekoppelten Geräten, mit Fortschritt, Pause, Abbruch, Wiederholen und Fortsetzen nach einem Verbindungsabbruch. Jede Datei wird per SHA-256 geprüft\n- Vor jedem Empfang fragt ClipBuddy nach. Pro Gerät lässt sich das abschalten\n- Windows: Dateien ins Fenster ziehen, auswählen, mit Strg+Alt+S oder auf Wunsch über das Kontextmenü des Explorers senden\n- Android: Dateien und Ordner auswählen oder über «Teilen» und «Als Datei mit ClipBuddy senden». Empfangenes liegt unter Downloads im Ordner «ClipBuddy»\n- Zwischenablageverlauf, verschlüsselt und zu Beginn ausgeschaltet: Suche, Filter, Favoriten, Anheften, Bildvorschau, Ablauf nach 1 Stunde bis 90 Tagen. Auf Wunsch von einem anderen Gerät abrufbar\n- Textbausteine mit Kategorien, Tags und Suche, auf Wunsch zwischen den Geräten abgeglichen\n- Windows: Version für PCs mit ARM-Prozessor\n- Windows: Netzwerkadapter wählen, Automatik nur in vertrauenswürdigen Netzwerken, Verbindungsdiagnose, Einstellungen exportieren, importieren und zurücksetzen, lokale Daten löschen\n- Android: Widget für den Startbildschirm\n- Dateien, Textbausteine und Verlauf brauchen auf beiden Geräten 0.4.0. Text, Links und Bilder gehen weiterhin auch mit 0.3.0"
   },
   {
    "id": "startbuddy",
