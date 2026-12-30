@@ -536,16 +536,16 @@
    "device": "phone",
    "self": false,
    "pkg": "ch.rolfwalker.startbuddy",
-   "code": 2026123002,
-   "version": "0.1.1",
+   "code": 2026123003,
+   "version": "0.2.0",
    "minSdk": 33,
    "cert": "8ed22d29e35816aa7fe0635fae2f5ed21baed280dfaa98e5eda2f62e59559d23",
-   "sha256": "64f772ea071d302d99546ab2a31494a50c610a115d587901ca9b5da76271fb7d",
+   "sha256": "c9697a2311844db0c668bf4be67944144a36e7eb257838799b1af245dd2c84c3",
    "icon": "",
-   "size": 2466243,
-   "url": "https://github.com/rolfwalker71-commits/StartBuddy-releases/releases/download/v0.1.1/StartBuddy-0.1.1-2026123002.apk",
-   "published": "2026-12-30T21:26:56Z",
-   "notes": "- Behoben: Widget-Auswahl, App-Übersicht, Suche und Einstellungen reagierten nicht auf Scrollen und Tippen, sobald sich der Finger leicht bewegte"
+   "size": 2483851,
+   "url": "https://github.com/rolfwalker71-commits/StartBuddy-releases/releases/download/v0.2.0/StartBuddy-0.2.0-2026123003.apk",
+   "published": "2026-12-30T21:53:06Z",
+   "notes": "- Widget-Stapel: Wischen klappt jetzt auch im Bogen, als kurzer Schnipser und über Widgets mit eigener Liste. Nach dem letzten Widget kommt wieder das erste\n- Zum Scrollen in einem Widget den Finger kurz halten, dann ziehen\n- Der Indikator rechts verschwindet nach ein paar Sekunden\n- Stapel können nach Tageszeit wechseln: Sie merken sich, was du wann wählst\n- Raster wählbar: 4 × 5, 4 × 6, 4 × 7, 5 × 6 oder 5 × 7\n- Kategorie einer App von Hand ändern\n- Doppeltippen auf eine leere Stelle sperrt den Bildschirm"
   },
   {
    "id": "apphub",
