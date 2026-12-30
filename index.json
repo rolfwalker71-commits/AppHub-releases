@@ -506,6 +506,27 @@
    "notes": "- Zwischen Beiträgen wischen, mit Anzeige «3 von 12»\n- Drei Widgets in vielen Grössen: Ausgabe, Überblick und Schlagzeilen, mit Anzahl Beiträgen und letzter Aktualisierung\n- Widgets hinzufügen: Einstellungen, Widgets"
   },
   {
+   "id": "clipbuddy",
+   "name": "ClipBuddy",
+   "desc": "Gemeinsame Zwischenablage mit dem PC",
+   "group": "Technik",
+   "family": false,
+   "repo": "rolfwalker71-commits/ClipBuddy-releases",
+   "device": "phone",
+   "self": false,
+   "pkg": "ch.rolfwalker.clipbuddy",
+   "code": 2026123003,
+   "version": "0.2.1",
+   "minSdk": 31,
+   "cert": "05b28cf358b77a54752e48e8ff5a2c656cbfa200a459059d46907f9f3380c361",
+   "sha256": "300f6e52eca7bbb82bc19ea7fba169605ed8dc317073aed4a9d40af64447c4ee",
+   "icon": "icons/clipbuddy.png",
+   "size": 3957046,
+   "url": "https://github.com/rolfwalker71-commits/ClipBuddy-releases/releases/download/v0.2.1/ClipBuddy-0.2.1-2026123003.apk",
+   "published": "2026-12-30T19:21:13Z",
+   "notes": "- Updates kommen jetzt aus dem öffentlichen Repository ClipBuddy-releases. Windows und Android finden neue Versionen ohne Anmeldung und ohne Token\n- Wer 0.1.0 oder 0.2.0 installiert hat, installiert diese Version einmal von Hand. Kopplungen und Einstellungen bleiben erhalten"
+  },
+  {
    "id": "apphub",
    "name": "App-Hub",
    "desc": "Alle eigenen Apps an einem Ort",

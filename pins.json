@@ -11,6 +11,10 @@
   "pkg": "ch.rolfwalker.circle",
   "cert": "8ed27b6446fc2f3d6c55a35d9a0620025eb346dc1d51d7db915d0e5b55fed8bd"
  },
+ "clipbuddy": {
+  "pkg": "ch.rolfwalker.clipbuddy",
+  "cert": "05b28cf358b77a54752e48e8ff5a2c656cbfa200a459059d46907f9f3380c361"
+ },
  "eidgenoss": {
   "pkg": "ch.rolfwalker.eidgenoss",
   "cert": "2d8ffd0fa2d3ad0013c6f7731cf67da78ae872e40d402c773b13601d27e20545"
