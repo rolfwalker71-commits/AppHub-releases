@@ -24,5 +24,6 @@
   {"id": "russisch", "name": "Russisch A1–B2", "desc": "Russisch lernen", "group": "Freizeit", "family": false, "repo": "rolfwalker71-commits/LanguageBuddyRussian-releases", "apk": "^Russisch-.*\\.apk$"},
   {"id": "znueni", "name": "Znüni", "desc": "RSS-Reader mit zwei Ausgaben am Tag", "group": "Alltag", "family": false, "repo": "rolfwalker71-commits/Znueni-releases", "apk": "^Znueni-.*\\.apk$"},
   {"id": "clipbuddy", "name": "ClipBuddy", "desc": "Gemeinsame Zwischenablage mit dem PC", "group": "Technik", "family": false, "repo": "rolfwalker71-commits/ClipBuddy-releases", "apk": "^ClipBuddy-\\d.*\\.apk$"},
+  {"id": "startbuddy", "name": "StartBuddy", "desc": "Launcher mit Widget-Stapeln und grossen Ordnern", "group": "Technik", "family": false, "repo": "rolfwalker71-commits/StartBuddy-releases", "apk": "^StartBuddy-.*\\.apk$"},
   {"id": "apphub", "name": "App-Hub", "desc": "Alle eigenen Apps an einem Ort", "group": "Technik", "family": false, "repo": "rolfwalker71-commits/AppHub-releases", "apk": "^AppHub-.*\\.apk$", "self": true}
 ] }
