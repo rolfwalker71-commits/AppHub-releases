@@ -515,16 +515,16 @@
    "device": "phone",
    "self": false,
    "pkg": "ch.rolfwalker.clipbuddy",
-   "code": 2026123003,
-   "version": "0.2.1",
+   "code": 2026123004,
+   "version": "0.3.0",
    "minSdk": 31,
    "cert": "05b28cf358b77a54752e48e8ff5a2c656cbfa200a459059d46907f9f3380c361",
-   "sha256": "300f6e52eca7bbb82bc19ea7fba169605ed8dc317073aed4a9d40af64447c4ee",
+   "sha256": "53f0c457b9bf0bb02c824c21351cf423051337c6bcd1353aaac0d4eb5e51c232",
    "icon": "icons/clipbuddy.png",
-   "size": 3957046,
-   "url": "https://github.com/rolfwalker71-commits/ClipBuddy-releases/releases/download/v0.2.1/ClipBuddy-0.2.1-2026123003.apk",
-   "published": "2026-12-30T19:21:13Z",
-   "notes": "- Updates kommen jetzt aus dem öffentlichen Repository ClipBuddy-releases. Windows und Android finden neue Versionen ohne Anmeldung und ohne Token\n- Wer 0.1.0 oder 0.2.0 installiert hat, installiert diese Version einmal von Hand. Kopplungen und Einstellungen bleiben erhalten"
+   "size": 4055270,
+   "url": "https://github.com/rolfwalker71-commits/ClipBuddy-releases/releases/download/v0.3.0/ClipBuddy-0.3.0-2026123004.apk",
+   "published": "2026-12-30T20:24:43Z",
+   "notes": "- Android: Kopien vom Handy gehen automatisch an die anderen Geräte, wenn die kostenlose App Shizuku läuft. ClipBuddy führt durch die Einrichtung. Ohne Shizuku bleibt alles wie bisher\n- Bilder und Screenshots bis 10 MB in beide Richtungen, am Handy auch über das Teilen-Menü\n- Ausschlusslisten: Kopien aus bestimmten Apps oder mit bestimmtem Inhalt werden nie automatisch gesendet. Bekannte Passwortmanager sind eingetragen\n- Privater Modus: Das Gerät empfängt weiter, sendet aber nichts automatisch\n- Pro Gerät wählbar: Text, Links, Bilder\n- Behoben: Ein Gerät, das genau beim Verbinden entfernt wurde, konnte vertraut bleiben\n- Neue Icons für Windows und Android\n- Bilder brauchen auf beiden Geräten 0.3.0. Text und Links gehen weiterhin auch mit 0.2.1"
   },
   {
    "id": "apphub",
