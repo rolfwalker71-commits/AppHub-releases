@@ -87,6 +87,10 @@
   "pkg": "ch.rolfwalker.spielebox",
   "cert": "1201ee7081aba3dbc1e66c9904307fcb4893455bcbf6c102651118c0598fe724"
  },
+ "startbuddy": {
+  "pkg": "ch.rolfwalker.startbuddy",
+  "cert": "8ed22d29e35816aa7fe0635fae2f5ed21baed280dfaa98e5eda2f62e59559d23"
+ },
  "sysinfo": {
   "pkg": "ch.rolfwalker.sysinfo",
   "cert": "76fc10195cd6c7de5bb06b885cc3497461edf531056c56b2ebaebd0316f57f83"

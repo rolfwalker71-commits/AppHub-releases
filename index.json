@@ -527,6 +527,27 @@
    "notes": "- Android: Kopien vom Handy gehen automatisch an die anderen Geräte, wenn die kostenlose App Shizuku läuft. ClipBuddy führt durch die Einrichtung. Ohne Shizuku bleibt alles wie bisher\n- Bilder und Screenshots bis 10 MB in beide Richtungen, am Handy auch über das Teilen-Menü\n- Ausschlusslisten: Kopien aus bestimmten Apps oder mit bestimmtem Inhalt werden nie automatisch gesendet. Bekannte Passwortmanager sind eingetragen\n- Privater Modus: Das Gerät empfängt weiter, sendet aber nichts automatisch\n- Pro Gerät wählbar: Text, Links, Bilder\n- Behoben: Ein Gerät, das genau beim Verbinden entfernt wurde, konnte vertraut bleiben\n- Neue Icons für Windows und Android\n- Bilder brauchen auf beiden Geräten 0.3.0. Text und Links gehen weiterhin auch mit 0.2.1"
   },
   {
+   "id": "startbuddy",
+   "name": "StartBuddy",
+   "desc": "Launcher mit Widget-Stapeln und grossen Ordnern",
+   "group": "Technik",
+   "family": false,
+   "repo": "rolfwalker71-commits/StartBuddy-releases",
+   "device": "phone",
+   "self": false,
+   "pkg": "ch.rolfwalker.startbuddy",
+   "code": 2026123001,
+   "version": "0.1.0",
+   "minSdk": 33,
+   "cert": "8ed22d29e35816aa7fe0635fae2f5ed21baed280dfaa98e5eda2f62e59559d23",
+   "sha256": "ddd333f63037f39be5fa30e9f3ea690674ee42a322515d79e3892afcd54afccb",
+   "icon": "",
+   "size": 2466247,
+   "url": "https://github.com/rolfwalker71-commits/StartBuddy-releases/releases/download/v0.1.0/StartBuddy-0.1.0-2026123001.apk",
+   "published": "2026-12-30T21:09:03Z",
+   "notes": "Erste Version.\n- Widget-Stapel: mehrere Widgets auf einem Platz, Wechsel durch Wischen nach oben oder unten\n- Grosse Ordner von 1 × 1 bis 4 × 6, Apps starten direkt aus dem Ordner\n- App-Übersicht nach Kategorien, von A bis Z und nach Installation\n- Suche nach Apps, App-Kurzbefehlen und Kontakten, mit Rechner\n- Benachrichtigungspunkte, Rückgängig, Sicherung der Anordnung\n- Updates aus der App heraus"
+  },
+  {
    "id": "apphub",
    "name": "App-Hub",
    "desc": "Alle eigenen Apps an einem Ort",
