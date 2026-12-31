@@ -53,16 +53,16 @@
    "device": "phone",
    "self": false,
    "pkg": "ch.rolfwalker.circle",
-   "code": 2026122704,
-   "version": "0.21",
+   "code": 2026122705,
+   "version": "0.22",
    "minSdk": 29,
    "cert": "8ed27b6446fc2f3d6c55a35d9a0620025eb346dc1d51d7db915d0e5b55fed8bd",
-   "sha256": "d36c21d1e897aa4ab545635b2363d7baffe39ac9be1c91cdacc68d0f14d96678",
+   "sha256": "9f99801fa70bcf277c30f4d825b973170162bfc6ba706bceb345360d22abf97f",
    "icon": "icons/circle.png",
    "size": 19693337,
-   "url": "https://github.com/rolfwalker71-commits/Circles/releases/download/app-0.21-2026122704/circle-0.21-2026122704.apk",
-   "published": "2026-12-27T21:56:31Z",
-   "notes": "Android-App 0.21, Build 2026122704. circle-uhr-*.apk ist die App für die Galaxy Watch (noch auf keiner Uhr erprobt)."
+   "url": "https://github.com/rolfwalker71-commits/Circles/releases/download/app-0.22-2026122705/circle-0.22-2026122705.apk",
+   "published": "2026-12-31T13:33:03Z",
+   "notes": "Android-App 0.22, Build 2026122705. circle-uhr-*.apk ist die App für die Galaxy Watch (noch auf keiner Uhr erprobt)."
   },
   {
    "id": "hauszentralewidget",
