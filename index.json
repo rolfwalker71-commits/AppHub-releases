@@ -200,16 +200,16 @@
    "device": "phone",
    "self": false,
    "pkg": "ch.rolfwalker.wetter",
-   "code": 2026121201,
-   "version": "2.1",
+   "code": 2026123101,
+   "version": "2.2",
    "minSdk": 28,
    "cert": "b4ccad13dcb4f634f900a465d5aaecc9b957ab7a0e463260d1760956b112ff9a",
-   "sha256": "2429e8a8a918490a00ef30e2ec8578426418bebc246287fed1e8bf8d6221446e",
+   "sha256": "455701f1e585f26f622f8d9852fcdef2399c5c7ed00352ff21257fa1f4e6fd1f",
    "icon": "icons/wetter.png",
-   "size": 5903999,
-   "url": "https://github.com/rolfwalker71-commits/AndroidWeatherV2/releases/download/v2.1-2026121201/androidWeather-2.1-2026121201.apk",
-   "published": "2026-12-12T21:21:29Z",
-   "notes": "Material You: Farben vom Hintergrundbild (Android 12+, abschaltbar), tonale Karten und Navigation, Wetter-Widget in Systemfarben (Schalter «Widgets in Wetterfarbe» für den Himmel). Alle Inhalte unverändert. Bestehende Installationen aktualisieren sich über Mehr → Einstellungen → App-Update."
+   "size": 5923729,
+   "url": "https://github.com/rolfwalker71-commits/AndroidWeatherV2/releases/download/v2.2-2026123101/androidWeather-2.2-2026123101.apk",
+   "published": "2026-12-31T15:06:46Z",
+   "notes": "Neues Wetter-Widget (mittlere Grösse): Temperaturkurve der nächsten Stunden mit Nacht, Sonnenauf- und -untergang, Regenbalken und Wind samt starken Böen; Ort und Temperatur grösser und kräftiger. Passt auch in niedrige Raster wie 5 x 7. Sperrbildschirm- und Mond-Widgets in Material-You-Farben, schmalere Kopfzeile in der App. Bestehende Installationen aktualisieren sich über Mehr → Einstellungen → App-Update."
   },
   {
    "id": "hikeandbike",
