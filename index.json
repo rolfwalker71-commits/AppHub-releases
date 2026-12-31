@@ -347,16 +347,16 @@
    "device": "tv",
    "self": false,
    "pkg": "ch.rolfwalker.hauszentrale",
-   "code": 2026122710,
-   "version": "0.84.0",
+   "code": 2026123101,
+   "version": "0.85.0",
    "minSdk": 31,
    "cert": "06ad4d5a7bc0b1ebb14ba78f39edd7eda253d75501d9f9f9c37eb08d191e7121",
-   "sha256": "e7dfa4973bfe4d695c17a87bb44ee680b292b01b08ca4da3063e0f4bea22bd42",
+   "sha256": "2eccdc0e171bb4a69e3aa338735c8943f1c16c7f631c3a4be3a45b22f45bca58",
    "icon": "icons/hauszentrale.png",
    "size": 4995404,
-   "url": "https://github.com/rolfwalker71-commits/hauszentrale/releases/download/v0.84.0-2026122710/Hauszentrale-0.84.0-2026122710.apk",
-   "published": "2026-12-27T16:07:35Z",
-   "notes": "Home-Assistant-Dashboard: Die Karten verteilen sich ohne grosse Lücken auf die Spalten, der Schichtplan zeigt bei heute und morgen das Schichtbild. Die App selbst ist unverändert."
+   "url": "https://github.com/rolfwalker71-commits/hauszentrale/releases/download/v0.85.0-2026123101/Hauszentrale-0.85.0-2026123101.apk",
+   "published": "2026-12-31T13:19:59Z",
+   "notes": "Favoriten mit Startzeit und Ankunftsschätzung von Flightradar24, neue Einblendung «Favorit gelandet»; Abflugtafel mit echten Startzeiten (Server-Update nötig)"
   },
   {
    "id": "hockey",
