@@ -536,16 +536,16 @@
    "device": "phone",
    "self": false,
    "pkg": "ch.rolfwalker.startbuddy",
-   "code": 2026123103,
-   "version": "0.4.2",
+   "code": 2026123104,
+   "version": "0.4.3",
    "minSdk": 33,
    "cert": "8ed22d29e35816aa7fe0635fae2f5ed21baed280dfaa98e5eda2f62e59559d23",
-   "sha256": "efa006061a55b70d3291343abf311d189d12c47fad4c4980ad5dc21002eea186",
+   "sha256": "a6c42de6bdfc7095ebf042df6c3f2c75bc8658bdb5993ea3963dbdbdec13e274",
    "icon": "icons/startbuddy.png",
-   "size": 2741019,
-   "url": "https://github.com/rolfwalker71-commits/StartBuddy-releases/releases/download/v0.4.2/StartBuddy-0.4.2-2026123103.apk",
-   "published": "2026-12-31T07:20:26Z",
-   "notes": "- Auch App-Übersicht, Suche und geöffnete Ordner sind neutral hell oder dunkel, ohne Farbe des Hintergrundbilds. Die Wahl unter «Aussehen» heisst jetzt «Hell oder dunkel» und gilt für alle diese Ansichten"
+   "size": 2757403,
+   "url": "https://github.com/rolfwalker71-commits/StartBuddy-releases/releases/download/v0.4.3/StartBuddy-0.4.3-2026123104.apk",
+   "published": "2026-12-31T07:52:52Z",
+   "notes": "- Form der Symbole wählbar: Standard, Kreis, Weich, Eckig oder Tropfen\n- Grösse der Symbole einstellbar von 70 bis 130 Prozent, für Startbildschirm, Dock, Karten, Ordner und Übersicht. Beides unter «Aussehen»"
   },
   {
    "id": "apphub",
