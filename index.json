@@ -536,16 +536,16 @@
    "device": "phone",
    "self": false,
    "pkg": "ch.rolfwalker.startbuddy",
-   "code": 2026123101,
-   "version": "0.4.0",
+   "code": 2026123102,
+   "version": "0.4.1",
    "minSdk": 33,
    "cert": "8ed22d29e35816aa7fe0635fae2f5ed21baed280dfaa98e5eda2f62e59559d23",
-   "sha256": "b1f4ebcad6f6de4382ef330b9fdbf284d985fd7bfc13ad58adcf88f93fa3f4eb",
+   "sha256": "a5648deceba41ae3104e6b11fc6e9e89a744f2894e2a8ff8b077d6d7235f4619",
    "icon": "icons/startbuddy.png",
-   "size": 2724635,
-   "url": "https://github.com/rolfwalker71-commits/StartBuddy-releases/releases/download/v0.4.0/StartBuddy-0.4.0-2026123101.apk",
-   "published": "2026-12-31T05:49:37Z",
-   "notes": "- App-Gruppen mit einem Knopfdruck auf den Startbildschirm legen. Die Gruppen sind feiner aufgeteilt, mit höchstens neun Apps pro Karte\n- Karten mit mehr Apps, als Platz haben, lassen sich nach oben und unten wischen\n- Mehrere Apps und Karten auswählen, dann zu einer Gruppe machen, gemeinsam verschieben oder entfernen\n- Karten vom Startbildschirm entfernen, ohne sie aufzulösen. Die Apps bleiben installiert\n- Neun eigene Widgets in mehreren Varianten: Uhr und Termine, Analoguhr, Kalender, Termine, Akku, Fortschritt, Speicher, Musik und Notiz\n- Variante, Farbe und Transparenz für jedes eigene Widget: lange drücken und «Aussehen» wählen\n- Einstellungen in Bereiche gegliedert"
+   "size": 2741019,
+   "url": "https://github.com/rolfwalker71-commits/StartBuddy-releases/releases/download/v0.4.1/StartBuddy-0.4.1-2026123102.apk",
+   "published": "2026-12-31T07:03:21Z",
+   "notes": "- Einstellungen und Widget-Auswahl sind neutral hell oder dunkel und nehmen keine Farbe mehr vom Hintergrundbild an. Wählbar unter «Aussehen»: Auto, Hell oder Dunkel\n- Jeder Bereich der Einstellungen hat eine eigene Farbe, dazu Icons bei Stil und Gesten"
   },
   {
    "id": "apphub",
